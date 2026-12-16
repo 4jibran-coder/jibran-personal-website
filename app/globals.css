@@ -82,3 +82,10 @@ button.cover-portrait:focus-visible{outline:3px solid #285fb4;outline-offset:5px
   .cover-mentor {grid-template-columns:1fr;gap:16px}
   .cover-mentor p {grid-column:auto;grid-row:auto}
 }
+
+.profile-action{display:inline-flex;align-items:center;padding:13px 22px;border-radius:30px;background:var(--ink);color:white;font-size:15px;font-weight:500;text-decoration:none}
+.profile-action:hover{text-decoration:underline;text-underline-offset:4px}
+.career-direction .profile-action{margin-top:20px}
+@media(max-width:1150px){.nav .nav-note{display:none}.nav nav a{padding-inline:10px}}
+@media(max-width:760px){.nav nav{display:flex;flex-wrap:wrap;justify-content:center}.nav nav a{flex:1 0 auto;padding-inline:7px}}
+@media(max-width:480px){.nav nav a{flex-basis:23%;padding-inline:2px}}

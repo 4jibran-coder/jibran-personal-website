@@ -1,0 +1,37 @@
+.hero,.cards,.steps{display:grid;gap:16px;grid-template-columns:1.25fr 1fr}
+.hero>*,.cards article{border-radius:9px;overflow:hidden}
+.hero>div,.cards article{padding:clamp(24px,3.3vw,52px)}
+.hero figure{position:relative;margin:0}
+.hero img{object-fit:cover}
+.hero h1{font-size:clamp(52px,6.3vw,100px);line-height:.97;margin:32px 0 24px;letter-spacing:-.06em}
+.hero h1 em{padding-left:6%}
+.guide p{max-width:60ch;line-height:1.65}
+.actions{display:flex;align-items:center;gap:16px 24px;flex-wrap:wrap;margin-top:28px;font-size:14px}
+.actions a:first-child{background:var(--paper);color:var(--ink);border-radius:26px;padding:12px 18px}
+.actions a:last-child,.cards a:hover,.actions a:hover{text-decoration:underline;text-underline-offset:4px}
+.steps{grid-template-columns:1fr 2fr;margin:clamp(40px,5vw,80px) 0}
+.guide h2,.cards h3{font:clamp(35px,3.6vw,56px)/1.06 var(--serif);letter-spacing:-.05em;margin:10px 0 24px}
+.steps details,.cards li{border-top:1px solid var(--line)}
+.steps details:last-child,.cards ul{border-bottom:1px solid var(--line)}
+.steps summary{display:grid;grid-template-columns:42px 1fr 24px;align-items:center;cursor:pointer;list-style:none;font:clamp(21px,2vw,30px)/1.15 var(--serif);padding:20px 0}
+.steps summary::-webkit-details-marker{display:none}
+.steps i{color:#a92d42;font-size:17px}
+.steps summary:after{content:'+';text-align:center}
+.steps details[open] summary:after{content:'−'}
+.steps p,.steps blockquote{margin:0 32px 20px 42px;max-width:70ch}
+.steps blockquote{border-left:3px solid #a92d42;padding-left:18px;font:italic 20px/1.45 var(--serif)}
+.cards{grid-template-columns:1fr 1fr;margin-bottom:44px;--line:#22282044}
+.cards article{display:flex;flex-direction:column}
+.cards h3{font-size:clamp(32px,3vw,48px)}
+.cards ul{margin:24px 0 0}
+.cards a{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:10px}
+.cards a span{font-size:12px}
+@media(max-width:720px){
+ .hero,.cards,.steps{grid-template-columns:1fr}
+ .hero figure{height:190px}
+ .hero h1{font-size:clamp(37px,10.7vw,66px)}
+ .steps p,.steps blockquote{margin-inline:0}
+ .steps summary{grid-template-columns:32px 1fr 22px}
+ .steps h2{margin-bottom:8px}
+ .guide p{font-size:15px}
+}
